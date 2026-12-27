@@ -4,10 +4,15 @@ The zReader APK contains the works below.
 
 - **Readium Kotlin Toolkit** <https://github.com/readium/kotlin-toolkit>, BSD 3-Clause (text below).
 - **jsoup** <https://jsoup.org>, MIT (text below).
-- **AndroidX, Jetpack Compose, Kotlin, kotlinx, OkHttp, Okio, Coil, Guava, Accompanist, Timber, Koi, JSpecify**: Apache License 2.0 (text below).
+- **LiteRT-LM and LiteRT** <https://github.com/google-ai-edge/LiteRT-LM>, (c) Google, Apache License 2.0 (text below).
+- **AndroidX, Jetpack Compose, Kotlin, kotlinx, OkHttp, Okio, Coil, Guava, Gson, Accompanist, Timber, Koi, JSpecify**: Apache License 2.0 (text below).
 - **Public Suffix List** <https://publicsuffix.org/list/> (inside OkHttp), Mozilla Public License 2.0 <https://mozilla.org/MPL/2.0/>. Unchanged; the source is at the first address.
 - **OpenDyslexic 2.001**, (c) 2012 Abelardo Gonzalez, changes and additional glyphs under Creative Commons Attribution 3.0 <https://creativecommons.org/licenses/by/3.0/>, based on Bitstream Vera (text below).
 - **AccessibleDfA** and **iA Writer Duospace**: licences below, also inside the APK.
+
+The models are not in the APK. The app downloads them from Hugging Face when asked: **Qwen 3.5 0.8B** (Alibaba Cloud) and
+**Gemma 4 E2B** (Google), both Apache License 2.0, converted by the LiteRT community.
+Titles are looked up at [AniList](https://anilist.co) and [Open Library](https://openlibrary.org), which do not endorse zReader.
 
 zReader follows the behaviour of [KMReader](https://github.com/kmworks/kmreader) (MIT, (c) 2025 everpcpc) but contains none of its code.
 It works with [Komga](https://komga.org), and is not made or endorsed by either project.
